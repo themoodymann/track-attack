@@ -4,14 +4,18 @@ The machine that starts the game is the host. Other phones join the address prin
 
 ## Windows
 
-Install Node.js from https://nodejs.org, then double-click `start.bat`.
+Install Node.js (v18+) from https://nodejs.org, then double-click `start.bat`.
 
 ## Mac
 
-Install Node.js from https://nodejs.org. In Terminal, in this folder:
+Install Node.js (v18+) from https://nodejs.org, then double-click `start.command` (or in Terminal, run `./start.sh`).
+
+## Linux
+
+Install Node.js (v18+) from https://nodejs.org or your package manager. In a terminal, in this folder:
 
 ```sh
-bash start.sh
+./start.sh
 ```
 
 ## Android

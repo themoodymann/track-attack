@@ -7,9 +7,8 @@ if ! command -v node >/dev/null 2>&1; then
     echo "Run:  pkg install nodejs"
     echo "Then: bash start.sh"
   else
-    echo "Install Termux from F-Droid, open it, and run:"
-    echo "  pkg install nodejs"
-    echo "  bash start.sh"
+    echo "Install Node.js (v18+) from https://nodejs.org, then run:"
+    echo "  ./start.sh"
   fi
   exit 1
 fi
