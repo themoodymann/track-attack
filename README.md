@@ -1,6 +1,6 @@
 # Track Attack
 
-Music quiz for as many friends as you like, each with a phone or tablet.
+Music quiz with as many friends as you like, each with a phone or tablet.
 
 The machine that starts the game is the host. Other phones join the address printed in that window. Leave the window open while you play.
 
