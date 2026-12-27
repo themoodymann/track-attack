@@ -242,7 +242,7 @@ async function handle(req, res) {
   if (req.method === 'POST' && pathname.startsWith('/api/')) {
     const body = await readBody(req);
     if (pathname === '/api/games') {
-      sendJson(res, 200, game.createGame());
+      sendJson(res, 200, game.createGame(body));
       return;
     }
     if (pathname === '/api/join') {

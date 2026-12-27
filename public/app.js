@@ -2447,7 +2447,7 @@ async function openScreen() {
   try {
     sessionStorage.setItem('ta-role', 'host');
     if (!localStorage.getItem('ta-host')) {
-      const data = await post('/api/games', {});
+      const data = await post('/api/games', { auto: true });
       localStorage.setItem('ta-host', data.token);
     }
     connect();
