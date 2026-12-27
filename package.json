@@ -1,5 +1,6 @@
 {
   "name": "track-attack",
+  "description": "Music quiz for as many friends as you like, each with a phone or tablet.",
   "private": true,
   "type": "module",
   "scripts": {
