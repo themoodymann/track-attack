@@ -2152,7 +2152,7 @@ function bind() {
       }
       if (act === 'create') {
         await unlockAudio();
-        const data = await post('/api/games', {});
+        const data = await post('/api/games', { fresh: true });
         localStorage.setItem('ta-host', data.token);
         sessionStorage.setItem('ta-role', 'host');
         connect();
