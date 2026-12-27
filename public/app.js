@@ -14,7 +14,7 @@ let stoppingAudio = false;
 let armedClip = '';
 let clipOpening = false;
 let codeTouched = false;
-let musicMode = 'folder';
+let musicMode = 'curated';
 let chosenAvatar = '🦊';
 const AVATARS = ['🦊', '🐻', '🐼', '🦁', '🐯', '🐸', '🦄', '🐧', '🦉', '🐙', '🎸', '🎤', '🎧', '🌟', '🔥', '👑'];
 const viz = { ctx: null, analyser: null, source: null, frame: 0, floaters: null, namesAt: 0 };
@@ -117,7 +117,7 @@ function winChoice(win) {
 
 function answerRule(state) {
   if (state?.typeArtists) return 'Type the artist';
-  const count = Number(state?.artistOptionCount) || 40;
+  const count = Number(state?.artistOptionCount) || 12;
   return `Pick from ${count} artists`;
 }
 
